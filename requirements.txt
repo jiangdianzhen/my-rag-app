@@ -3,5 +3,6 @@ zhipuai
 langchain
 langchain-community
 langchain-core
+langchain-chroma
 chromadb
 python-dotenv
